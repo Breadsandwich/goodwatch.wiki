@@ -1,5 +1,5 @@
 # MVP List
-Goodwatch is a clone of GoodReads, a website for users to leave reviews, make recommendations, and make discussions on tv shows.
+Goodwatch, a Goodreads clone where users can review popular shows.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
