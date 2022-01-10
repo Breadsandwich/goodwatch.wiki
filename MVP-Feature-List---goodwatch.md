@@ -8,10 +8,8 @@ Goodwatch, a Goodreads clone where users can review popular shows.
 * Logged in users are directed to their profile page which displays their fauxtweets.
 * Logged out users are directed to a page displaying several recent fauxtweets.
 ## 2. Hosting on Heroku
-## 3. Watch status
-* Logged in users will browse to a movie or show and set the status for that show to 'has watched', or 'wants to watch'.
-* If logged in user clicks 'has watched' it will be added to their 'has watched' section and they will be redirected back to the list of shows/movies.
-* If logged in user clicks 'wants to watch' it will be added to their 'wants to watch' section and will redirect them to the main page of that show/movie.
+## 3. Shows
+*
 ## 4. Watchlist
 * Logged in users can create watchlist.
 * Logged in users can edit and delete their watchlists.
@@ -20,8 +18,10 @@ Goodwatch, a Goodreads clone where users can review popular shows.
 * Logged in users can post reviews on a show.
 * Logged in users can rate a show out of 5 stars.
 ## 6. Watch Status
-* Logged in users can add fauxtags to their fauxtweets.
-* All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
+Watch status
+* Logged in users will browse to a movie or show and set the status for that show to 'has watched', or 'wants to watch'.
+* If logged in user clicks 'has watched' it will be added to their 'has watched' section and they will be redirected back to the list of shows/movies.
+* If logged in user clicks 'wants to watch' it will be added to their 'wants to watch' section and will redirect them to the main page of that show/movie.
 ## 7. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
