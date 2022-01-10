@@ -13,9 +13,9 @@ Goodwatch is a clone of GoodReads, a website for users to leave reviews, make re
 * If logged in user clicks 'has watched' it will be added to their 'has watched' section and they will be redirected back to the list of shows/movies.
 * If logged in user clicks 'wants to watch' it will be added to their 'wants to watch' section and will redirect them to the main page of that show/movie.
 ## 4. Watchlist
-* Logged in users can post fauxcomments on fauxtweets.
-* Logged in users can edit and delete their own fauxcomments.
-* All users can view fauxcomments on fauxtweets.
+* Logged in users can create watchlist.
+* Logged in users can edit and delete their watchlists.
+* Watchlists will sort the user’s shows based on their read status, title, author’s name, rating, and date added.
 ## 5. Reviews
 * Logged in users can post reviews on a show.
 * Logged in users can rate a show out of 5 stars.
