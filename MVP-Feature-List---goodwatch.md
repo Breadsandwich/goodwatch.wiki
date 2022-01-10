@@ -4,9 +4,9 @@ Goodwatch, a Goodreads clone where users can review popular shows.
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like fauxtweeting and fauxliking posts).
-* Logged in users are directed to their profile page which displays their fauxtweets.
-* Logged out users are directed to a page displaying several recent fauxtweets.
+* Users can't use certain features without logging in (like adding or editing watch list).
+* Logged in users are directed to their profile page which displays their watch list.
+* Logged out users are directed to a page displaying a list of shows/movies.
 ## 2. Hosting on Heroku
 ## 3. Shows
 * Logged in users can add a show to watch.
