@@ -8,7 +8,7 @@ Goodwatch is a clone of GoodReads, a website for users to leave reviews, make re
 * Logged in users are directed to their profile page which displays their fauxtweets.
 * Logged out users are directed to a page displaying several recent fauxtweets.
 ## 2. Hosting on Heroku
-## 3. Watched status
+## 3. Watch status
 * Logged in users will browse to a movie or show and set the status for that show to 'has watched', or 'wants to watch'.
 * If logged in user clicks 'has watched' it will be added to their 'has watched' section and they will be redirected back to the list of shows/movies.
 * If logged in user clicks 'wants to watch' it will be added to their 'wants to watch' section and will redirect them to the main page of that show/movie.
