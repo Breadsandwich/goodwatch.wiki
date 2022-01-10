@@ -8,7 +8,7 @@ Goodwatch is a clone of GoodReads, a website for users to leave reviews, make re
 * Logged in users are directed to their profile page which displays their fauxtweets.
 * Logged out users are directed to a page displaying several recent fauxtweets.
 ## 2. Hosting on Heroku
-## 3. Shows
+## 3. GoodWatch
 * Logged in users can post fauxtweets.
 * Logged in users can edit and delete their own fauxtweets.
 * All users can view a sampling of the most recent fauxtweets.
@@ -17,9 +17,8 @@ Goodwatch is a clone of GoodReads, a website for users to leave reviews, make re
 * Logged in users can edit and delete their own fauxcomments.
 * All users can view fauxcomments on fauxtweets.
 ## 5. Reviews
-* Logged in users can fauxlike fauxtweets and fauxcomments.
-* Logged in users can remove their own fauxlike from fauxtweets and fauxcomments.
-* All users can see how many users have fauxliked a fauxtweet or fauxcomment.
+* Logged in users can post reviews on a show.
+* Logged in users can rate a show out of 5 stars.
 ## 6. Watch Status
 * Logged in users can add fauxtags to their fauxtweets.
 * All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
