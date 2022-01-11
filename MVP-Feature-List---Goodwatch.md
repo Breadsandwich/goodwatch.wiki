@@ -33,5 +33,7 @@ Goodwatch, a Goodreads clone where users can review popular shows.
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
-## 8. Bonus Features
-* something bonus
+## 8. Bonus Feature - random show
+* Any user can click 'random' and it will give them a random show.
+## 9. Bonus Feature - genre
+* shows will have a genre.
