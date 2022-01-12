@@ -14,11 +14,12 @@ Goodwatch, a Goodreads clone where users can review popular shows.
 * Logged in user can add shows.
 ## 4. Watchlist
 * Logged in users can create watchlists.
-* Logged in users can edit and delete their watchlists.
+* Logged in users can edit their watchlists.
+* Logged in users can delete their watchlists.
 * Watchlists will sort the user’s shows based on:
   * Watch status.
   * Title.
-  * Author's name.
+  * Director's name.
   * Rating.
   * Date added.
 ## 5. Reviews
