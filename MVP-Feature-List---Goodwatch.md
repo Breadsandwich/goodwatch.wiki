@@ -21,7 +21,7 @@ Goodwatch, a Goodreads clone where users can review popular shows.
   * Title.
   * Author's name.
   * Rating.
-* * Date added.
+  * Date added.
 ## 5. Reviews
 * Logged in users can post reviews on a show.
 * Logged in users can rate a show out of 5 stars.
