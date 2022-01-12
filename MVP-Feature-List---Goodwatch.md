@@ -27,10 +27,8 @@ Goodwatch, a Goodreads clone where users can review popular shows.
 * Logged in users can edit a review they made on a show.
 * Logged in users can delete a review they previously created.
 ## 6. Watch Status
-* User can create a new watch status by checking either 'has watched' or 'wants to watch' when logged in.
 * User can see their watch status displayed on their profile when logged in.
 * User can update their watch status to either 'has watched' or 'wants to watch' when logged in.
-* User can uncheck a watch status on their profile when logged in.
 ## 7. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
