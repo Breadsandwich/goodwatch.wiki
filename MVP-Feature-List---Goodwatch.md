@@ -9,10 +9,9 @@ Goodwatch, a Goodreads clone where users can review popular shows.
 * Logged out users are directed to a page displaying a list of shows/movies.
 ## 2. Hosting on Heroku
 ## 3. Shows
-* Logged in users can add a show to watch.
-* Logged in users can edit and delete their own show recommendation.
-* Logged in users can rate and leave comments on the show someone has added.
-* Logged in users can like a comment.
+* Logged in users can see all available shows.
+* Logged in users can edit and delete their own shows.
+* Logged in user can add shows.
 ## 4. Watchlist
 * Logged in users can create watchlists.
 * Logged in users can edit and delete their watchlists.
