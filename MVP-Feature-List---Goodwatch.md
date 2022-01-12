@@ -23,8 +23,10 @@ Goodwatch, a Goodreads clone where users can review popular shows.
   * Rating.
   * Date added.
 ## 5. Reviews
-* Logged in users can post reviews on a show.
-* Logged in users can rate a show out of 5 stars.
+* Logged in users can create a new review for a show.
+* Logged in users can view all reviews on a show.
+* Logged in users can edit a review they made on a show.
+* Logged in users can delete a review they previously created.
 ## 6. Watch Status
 * User can create a new watch status by checking either 'has watched' or 'wants to watch' when logged in.
 * User can see their watch status displayed on their profile when logged in.
