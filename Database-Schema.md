@@ -23,8 +23,8 @@
 
 | column name | datatype | details   |
 | ----------- | -------- | -------   |
-| userId      | INTEGER  |   PK      |
-| username    | VARCHAR  |   100     |
-| email       | VARCHAR  | UNIQUE 100|
-|hashPassword | PASSWORD | -------   |
+| userId      | INTEGER  | not null, PK      |
+| username    | VARCHAR  | not null  100     |
+| email       | VARCHAR  | not null UNIQUE 100|
+|hashPassword | PASSWORD | not null   |
 
