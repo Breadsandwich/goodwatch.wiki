@@ -91,7 +91,7 @@
 ## Reviews
 ### Creating a review
 * As a logged in user, I want to be able to post my thoughts and review on a show. [create]
- * When I'm on a `/shows:id` page:
+  * When I'm on a `/shows:id` page:
   * There is a section under the show details for posting reviews.
    * I can click a 'write a review' button and it brings me to a new page for posting a review.
    * There is a text area where I can write my review and a button to post the review when I am ready to post my review.
