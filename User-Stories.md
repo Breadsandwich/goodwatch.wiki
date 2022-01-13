@@ -72,9 +72,9 @@
   * When I'm on the `/watchlists/:userId` page:
     * I can view the user's watchlists, as well as the shows associated with it.
       * So that I can see what shows other people:
-      * Have watched.
-      * Are watching.
-      * Want to watch.
+        * Have watched.
+        * Are watching.
+        * Want to watch.
 
 ### Edit my Watchlists
 * As a logged in user, I want to be able to edit my watchlists by clicking an Edit button associated with the watchlist.
