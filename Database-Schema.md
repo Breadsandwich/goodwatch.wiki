@@ -6,9 +6,9 @@
 ## `watchlists`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
-| name        | varchar  | ------- |
-| userId      | integer  | ------- |
-| showId      | integer  | ------- |
+| name        | varchar  | not null, unique |
+| userId      | integer  | not null, unique |
+| showId      | integer  | not null, unique |
 * `userId` references `Users` table
 * `showId` references `Shows` table
 
