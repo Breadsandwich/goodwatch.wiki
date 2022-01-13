@@ -58,7 +58,7 @@
       * So that I can organize my shows.
 
 ### Viewing My Watchlists
-* As a ??UNAUTHORIZED?? user, I want to be able to view all the watchlists from a specific user.
+* As an unauthorized user, I want to be able to view all the watchlists from a specific user.
   * When I'm on the `/watchlists/:userId` page:
     * I can view the user's watchlists, as well as the shows associated with it.
       * So that I can see what shows other people:
