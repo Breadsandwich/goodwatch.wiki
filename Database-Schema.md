@@ -3,7 +3,7 @@
 | Header      | Title    | ------- |
 | Paragraph   | Text     | ------- |
 
-`watchlists`
+## `watchlists`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | name        | varchar  | ------- |
