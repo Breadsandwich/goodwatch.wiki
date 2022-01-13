@@ -50,16 +50,14 @@
     * I can view the content of the show, as well as the associated reviews and ratings.
     * So that I can read and interact with the thoughts of my friends and add my own thoughts on the show.
 
-User Stories
-
-# Watchlists
-## Create Watchlists
+## Watchlists
+### Create Watchlists
 * As a logged in user, I want to be able to create a new watchlist.
   * When I'm on the `/new-watchlist` page:
     * I can create a new watchlist.
       * So that I can organize my shows.
 
-## Viewing My Watchlists
+### Viewing My Watchlists
 * As a ??UNAUTHORIZED?? user, I want to be able to view all the watchlists from a specific user.
   * When I'm on the `/watchlists/:userId` page:
     * I can view the user's watchlists, as well as the shows associated with it.
@@ -68,13 +66,13 @@ User Stories
       * Are watching.
       * Want to watch.
 
-## Edit my Watchlists
+### Edit my Watchlists
 * As a logged in user, I want to be able to edit my watchlists by clicking an Edit button associated with the watchlist.
   * When I'm on the `/watchlist/:watchlistId`:
     * I can click "Edit" to make permanent changes to the watchlists I have created.
       * So that I can fix any errors or remove a show from a watchlist.
 
-## Delete my Watchlists
+### Delete my Watchlists
 * As a logged in user, I want to be able to edit my watchlists by clicking a Delete button associated with the watchlist.
   * When I'm on the `/watchlist/:watchlistId`:
     * I can click "Delete" to permanently delete a watchlist I have created.
