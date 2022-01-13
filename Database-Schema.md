@@ -1,4 +1,4 @@
-
+# Database Schema
 ## `watchlists`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
