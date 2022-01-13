@@ -54,6 +54,11 @@
   * When I'm on the /shows, /shows/:id, or /users/:id/shows pages:
     * I can click "Edit" to make permanent changes to show I have posted.
     * So that I can fix any errors I make in my show's description.
+### Deleting Shows
+*As a logged in user, I want to be able to delete my show by clicking a Delete button associated with the show anywhere that show appears.
+  * When I'm on the /shows, /shows/:id, or /users/:id/shows pages:
+    * I can click "Delete" to permanently delete a show I have posted.
+    * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 ## Watchlists
 ### Create Watchlists
