@@ -37,16 +37,16 @@
 ## Shows
 ### Create Shows
 * As a logged-in user, I want to be able to add new shows
-  * When I'm on the /new-show page:
+  * When I'm on the `/new-show` page:
     * I can add a create and submit a new show
     * So that I can share a show I like to watch
 ### View Shows
 * As a logged in or logged out user, I want to be able to view all available shows.
-  * When I'm on the /shows page:
+  * When I'm on the `/shows` page:
     * I can view all listed shows.
     * So that I can learn about new shows that I might not have watch yet.
 * As a logged in or logged out user, I want to be able to view a specific show and its associated reviews and ratings.
-  * When I'm on the /shows/:id page:
+  * When I'm on the `/shows/:id` page:
     * I can view the content of the show, as well as the associated reviews and ratings.
     * So that I can read and interact with the thoughts of my friends and add my own thoughts on the show.
 
