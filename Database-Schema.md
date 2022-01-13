@@ -20,3 +20,6 @@
 | showId      | integer    | not null, foreign key |
 | review      | text    | not null |
 | rating      | numeric    | not null |
+* `userId` references `Users` table
+* `showId` references `Shows` table
+
