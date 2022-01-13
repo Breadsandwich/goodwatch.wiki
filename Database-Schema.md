@@ -1,5 +1,5 @@
 # Database Schema
-## `watchlists`
+## `Watchlists`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | name        | varchar  | not null, unique |
@@ -8,7 +8,7 @@
 * `userId` references `Users` table
 * `showId` references `Shows` table
 
-## `reviews`
+## `Reviews`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
 | reviewId      | integer    | not null, primary key |
