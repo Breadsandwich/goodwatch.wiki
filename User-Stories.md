@@ -49,6 +49,11 @@
   * When I'm on the `/shows/:id` page:
     * I can view the content of the show, as well as the associated reviews and ratings.
     * So that I can read and interact with the thoughts of my friends and add my own thoughts on the show.
+### Updating Shows
+* As a logged in user, I want to be able to edit my show by clicking an Edit button associated with the show anywhere that show appears.
+  * When I'm on the /shows, /shows/:id, or /users/:id/shows pages:
+    * I can click "Edit" to make permanent changes to show I have posted.
+    * So that I can fix any errors I make in my show's description.
 
 ## Watchlists
 ### Create Watchlists
