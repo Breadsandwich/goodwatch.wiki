@@ -34,10 +34,10 @@
     * I can log out of my account and be redirected to a page displaying featured game recommendations.
       * So that I can easily log out to keep my information secure.
 
-### Shows
+## Shows
 
-### Watchlists
+## Watchlists
 
-### Reviews
+## Reviews
 
-### Watch Status
+## Watch Status
