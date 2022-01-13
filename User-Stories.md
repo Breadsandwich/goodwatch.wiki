@@ -46,30 +46,30 @@ User Stories
 # Watchlists
 ## Create Watchlists
 * As a logged in user, I want to be able to create a new watchlist.
-* * When I'm on the `/new-watchlist` page:
-* * * I can create a new watchlist.
-* * * * So that I can organize my shows.
+  * When I'm on the `/new-watchlist` page:
+    * I can create a new watchlist.
+      * So that I can organize my shows.
 
 ## Viewing My Watchlists
 * As a ??UNAUTHORIZED?? user, I want to be able to view all the watchlists from a specific user.
-* * When I'm on the `/watchlists/:userId` page:
-* * * I can view the user's watchlists, as well as the shows associated with it.
-* * * * So that I can see what shows other people:
-* * * * * Have watched.
-* * * * * Are watching.
-* * * * * Want to watch.
+  * When I'm on the `/watchlists/:userId` page:
+    * I can view the user's watchlists, as well as the shows associated with it.
+      * So that I can see what shows other people:
+      * Have watched.
+      * Are watching.
+      * Want to watch.
 
 ## Edit my Watchlists
 * As a logged in user, I want to be able to edit my watchlists by clicking an Edit button associated with the watchlist.
-* * When I'm on the `/watchlist/:watchlistId`:
-* * * I can click "Edit" to make permanent changes to the watchlists I have created.
-* * * * So that I can fix any errors or remove a show from a watchlist.
+  * When I'm on the `/watchlist/:watchlistId`:
+    * I can click "Edit" to make permanent changes to the watchlists I have created.
+      * So that I can fix any errors or remove a show from a watchlist.
 
 ## Delete my Watchlists
 * As a logged in user, I want to be able to edit my watchlists by clicking a Delete button associated with the watchlist.
-* * When I'm on the `/watchlist/:watchlistId`:
-* * * I can click "Delete" to permanently delete a watchlist I have created.
-* * * * So that I can keep on my profile only the watchlists that really interest me.
+  * When I'm on the `/watchlist/:watchlistId`:
+    * I can click "Delete" to permanently delete a watchlist I have created.
+      * So that I can keep on my profile only the watchlists that really interest me.
 
 ## Reviews
 
