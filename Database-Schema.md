@@ -9,3 +9,5 @@
 | name        | varchar  | ------- |
 | userId      | integer  | ------- |
 | showId      | integer  | ------- |
+* `userId` references `Users` table
+* `showId` references `Shows` table
