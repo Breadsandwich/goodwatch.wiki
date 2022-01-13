@@ -18,5 +18,5 @@
 | reviewId      | integer    | not null, primary key |
 | userId      | integer    | not null, foreign key |
 | showId      | integer    | not null, foreign key |
-| review      | text    | not null, primary key |
-| rating      | numeric    | not null, primary key |
+| review      | text    | not null |
+| rating      | numeric    | not null |
