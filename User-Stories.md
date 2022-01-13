@@ -93,24 +93,24 @@
 * As a logged in user, I want to be able to post my thoughts and review on a show. [create]
   * When I'm on a `/shows:id` page:
   * There is a section under the show details for posting reviews.
-   * I can click a 'write a review' button and it brings me to a new page for posting a review.
-   * There is a text area where I can write my review and a button to post the review when I am ready to post my review.
+    * I can click a 'write a review' button and it brings me to a new page for posting a review.
+    * There is a text area where I can write my review and a button to post the review when I am ready to post my review.
 
 ### Viewing reviews
 * As a logged in user or guest user, I want to be able to view my own reviews and other user reviews on a show.
-* When I'm on a `/shows:id` page:
- * I am able to scroll down and see all the reviews on a show.
+  * When I'm on a `/shows:id` page:
+    * I am able to scroll down and see all the reviews on a show.
 
 ### Updating reviews
 * As a logged in user, I want to be able to edit my reviews that I posted on a show.
-* When I'm on a `/shows:id` page:
- * I can see the review I posted on top of the other reviews
-  * There is an edit button that allows me to edit my review.
+  * When I'm on a `/shows:id` page:
+    * I can see the review I posted on top of the other reviews
+    * There is an edit button that allows me to edit my review.
 
 ### Deleting reviews
 * As a logged in user, I can delete reviews that I posted on shows.
-* When I am on a `/shows:id` page:
- * There is a delete button next to the edit button that allows me to delete my review
+  * When I am on a `/shows:id` page:
+    * There is a delete button next to the edit button that allows me to delete my review
 
 ## Watch Status
 ### Viewing Watch Status
