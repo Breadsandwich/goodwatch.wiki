@@ -19,7 +19,7 @@
 * `userId` references `Users` table
 * `showId` references `Shows` table
 
-Users
+## `Users`
 
 | column name | datatype | details   |
 | ----------- | -------- | -------   |
