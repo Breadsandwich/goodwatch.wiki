@@ -113,6 +113,9 @@
  * There is a delete button next to the edit button that allows me to delete my review
 
 ## Watch Status
+### Viewing Watch Status
 * As a logged in user, I want to be able to see my watched status displayed in my profile, so that I can see what shows/movies I should watch next.
+
+### Updating Watch Status
 * As a logged in user, I want to be able to update my watch status in my profile to either 'has watched' or 'wants to watch', so that I can add 
   * shows/movies that I want to watch, or update shows/movies that I have watched.
