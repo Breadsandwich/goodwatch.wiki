@@ -1,7 +1,3 @@
-| column name | datatype | details |
-| ----------- | -------- | ------- |
-| Header      | Title    | ------- |
-| Paragraph   | Text     | ------- |
 
 ## `watchlists`
 | column name | datatype | details |
