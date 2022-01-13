@@ -1,9 +1,9 @@
 | column name | datatype | details |
 | ----------- | -------- | ------- |
-| id          | not null PK    | ------- |
-| name        | Text     | ------- |
-| description | Text     | ------- |         
-| review      | Text     | ------- |
-| overallRating| Text     | ------- |
-| watchStatus | Text     | ------- |
-| genre       | Text     | ------- |
+| id          | Integer    | not null PK|
+| name        | String(50)     | not null  |
+| description |  String(500)    | not null  |         
+| review      | String(100)     | ------- |
+| overallRating| Numeric(3, 2)     | ------- |
+| watchStatus | String     |not null |
+| genre       | String     | not null |
