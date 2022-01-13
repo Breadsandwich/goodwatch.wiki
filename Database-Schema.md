@@ -19,3 +19,12 @@
 * `userId` references `Users` table
 * `showId` references `Shows` table
 
+Users
+
+| column name | datatype | details   |
+| ----------- | -------- | -------   |
+| userId      | INTEGER  |   PK      |
+| username    | VARCHAR  |   100     |
+| email       | VARCHAR  | UNIQUE 100|
+|hashPassword | PASSWORD | -------   |
+
