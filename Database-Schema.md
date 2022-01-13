@@ -1,4 +1,4 @@
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| column name | datatype | details |
+| ----------- | -------- | ------- |
+| Header      | Title    | ------- |
+| Paragraph   | Text     | ------- |
