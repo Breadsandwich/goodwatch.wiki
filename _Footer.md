@@ -1,6 +1,6 @@
 | column name | datatype | details |
 | ----------- | -------- | ------- |
-| id          | Title    | ------- |
+| id          | not null PK    | ------- |
 | name        | Text     | ------- |
 | description | Text     | ------- |         
 | review      | Text     | ------- |
