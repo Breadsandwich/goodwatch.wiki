@@ -28,3 +28,4 @@
 | email       | VARCHAR  | not null UNIQUE 100|
 |hashPassword | PASSWORD | not null   |
 * `userId` references `Watchlists` table
+* `userId` references `Reviews` table
