@@ -41,3 +41,6 @@
 ## Reviews
 
 ## Watch Status
+*As a logged in user, I want to be able to see my watched status displayed in my profile, so that I can see what shows/movies I should watch next.
+*As a logged in user, I want to be able to update my watch status in my profile to either 'has watched' or 'wants to watch', so that I can add 
+  *shows/movies that I want to watch, or update shows/movies that I have watched.
