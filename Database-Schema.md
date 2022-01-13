@@ -27,4 +27,4 @@
 | username    | VARCHAR  | not null  100     |
 | email       | VARCHAR  | not null UNIQUE 100|
 |hashPassword | PASSWORD | not null   |
-*`userId` references `Watchlists` table
+* `userId` references `Watchlists` table
