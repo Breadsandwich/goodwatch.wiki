@@ -15,6 +15,7 @@ This page displays an account signup form
 
 ## `/`
 This page displays the links to login, signup, and a container for discovering new shows.
+* get /
 
 # `/shows`
 This page displays a catalog of shows with a navbar with a list of genres.
