@@ -23,7 +23,7 @@ This page displays a catalog of shows with a navbar with a list of genres.
 * `post: /new-show-form`
 * `get: /shows ` 
 
-# shows/:showId
+# `shows/:showId`
 This page displays a specific show unique to the show ID.
 * `get: /shows/:showId`
 
