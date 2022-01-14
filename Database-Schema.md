@@ -14,6 +14,7 @@
 ## `Watchlists`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
+| id          | integer  | not null, PK|
 | name        | varchar  | not null, unique |
 | userId      | integer  | not null, foreignKey |
 | showId      | integer  | not null, foreignKey |
@@ -23,7 +24,7 @@
 ## `Reviews`
 | column name | datatype | details |
 | ----------- | -------- | ------- |
-| reviewId      | integer    | not null, primary key |
+| id          | integer    | not null, primary key |
 | userId      | integer    | not null, foreign key |
 | showId      | integer    | not null, foreign key |
 | review      | text    | not null |
@@ -35,7 +36,7 @@
 
 | column name | datatype | details   |
 | ----------- | -------- | -------   |
-| userId      | INTEGER  | not null, PK      |
+| id      | INTEGER  | not null, PK      |
 | username    | VARCHAR  | not null  100     |
 | email       | VARCHAR  | not null UNIQUE 100|
 |hashPassword | PASSWORD | not null   |
