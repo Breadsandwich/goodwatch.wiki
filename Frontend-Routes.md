@@ -12,3 +12,5 @@ This page displays a log in form
 This page displays an account signup form
 * `GET /login`
 * `POST /login`
+
+## `/`
