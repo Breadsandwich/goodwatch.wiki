@@ -18,8 +18,8 @@
 | name        | varchar  | not null, unique |
 | userId      | integer  | not null, foreignKey |
 | showId      | integer  | not null, foreignKey |
-* `userId` references `Users` table
-* `showId` references `Shows` table
+* `userId` references `Users.id` table
+* `showId` references `Shows.id` table
 
 ## `Reviews`
 | column name | datatype | details |
@@ -29,8 +29,8 @@
 | showId      | integer    | not null, foreign key |
 | review      | text    | not null |
 | rating      | numeric    | not null |
-* `userId` references `Users` table
-* `showId` references `Shows` table
+* `userId` references `Users.id` table
+* `showId` references `Shows.id` table
 
 ## `Users`
 
@@ -39,6 +39,5 @@
 | id      | INTEGER  | not null, PK      |
 | username    | VARCHAR  | not null  100     |
 | email       | VARCHAR  | not null UNIQUE 100|
-|hashPassword | PASSWORD | not null   |
-* `userId` references `Watchlists` table
-* `userId` references `Reviews` table
+|hashPassword | VARCHAR | not null   |
+
