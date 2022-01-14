@@ -20,18 +20,18 @@ get: /new-show-form
 post: /new-show-form
 get: /shows  
 # shows/:showId
-get: /shows/:showId
+* get: /shows/:showId
 
 
 # `/watchlists`
-get: /users/:userId/watchlists
-get: /users/:userId/watchlists/:watchlistId
-get: /users/:userId/watchlists/edit
+* get: /users/:userId/watchlists
+* get: /users/:userId/watchlists/:watchlistId
+* get: /users/:userId/watchlists/edit
 
 
 # `/reviews`
-get: /reviews/new/:showId
-post: /shows/:showId
-get: /reviews/:reviewId
+* get: /reviews/new/:showId
+* post: /shows/:showId
+* get: /reviews/:reviewId
 
 
