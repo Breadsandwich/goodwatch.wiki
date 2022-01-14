@@ -28,7 +28,7 @@ This page displays a specific show unique to the show ID.
 * `get: /shows/:showId`
 
 
-# `/watchlists`
+# `/users/:userId/watchlists`
 This will be inside our user's profile page. It is going to display a section with a list of our watchlists.
 * `get: /users/:userId/watchlists`
 * `get: /users/:userId/watchlists/:watchlistId`
