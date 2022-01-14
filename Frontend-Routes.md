@@ -15,7 +15,7 @@ This page displays an account signup form
 
 ## `/`
 
-# Shows
+# `/shows`
 get: /new-show-form
 post: /new-show-form
 get: /shows  
@@ -23,15 +23,15 @@ get: /shows
 get: /shows/:showId
 
 
-# watchlists
-get: /user/:userId/watchlist
-get: /user/:userId/watchlist/:watchlistId
-get: /user/:userId/watchlist/edit
+# `/watchlists`
+get: /users/:userId/watchlists
+get: /users/:userId/watchlists/:watchlistId
+get: /users/:userId/watchlists/edit
 
 
-# reviews
-get: /review/new/:showId
+# `/reviews`
+get: /reviews/new/:showId
 post: /shows/:showId
-get: /review/:reviewId
+get: /reviews/:reviewId
 
 
