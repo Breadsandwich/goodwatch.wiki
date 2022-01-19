@@ -6,7 +6,6 @@
 | id          | Integer    | not null PK|
 | name        | String(50)     | not null, unique  |
 | description |  String(500)    | not null  |         
-| reviewId      | integer     | ------- |
 | overallRating| Numeric(3, 2)     | ------- |
 | watchStatus | String     |not null |
 | genre       | String     | not null |
