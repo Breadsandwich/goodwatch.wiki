@@ -7,7 +7,7 @@
 | name        | String(50)     | not null, unique  |
 | description |  String(500)    | not null  |         
 | overallRating| Numeric(3, 2)     | ------- |
-| watchStatus | String     |nullable |
+| watchStatus | String     |-------  |
 | genre       | String     | not null |
 
 ## `Watchlists`
